@@ -326,5 +326,5 @@ node wasm/bench_wasm.mjs
 
 - [[Architecture]] — Design choices behind performance
 - [[GPU-Backends]] — GPU backend details (CUDA, OpenCL, Metal, ROCm)
-- [Live Benchmark Dashboard](https://shrec.github.io/UltrafastSecp256k1/dev/bench/)
-- [Full Benchmarks (docs)](https://github.com/shrec/UltrafastSecp256k1/blob/main/docs/BENCHMARKS.md)
+- [Live Benchmark Dashboard](https://shrec.github.io/Secp256K1fast/dev/bench/)
+- [Full Benchmarks (docs)](https://github.com/shrec/Secp256K1fast/blob/main/docs/BENCHMARKS.md)

@@ -28,7 +28,7 @@
 sudo apt-get install -y cmake ninja-build g++-12
 
 # Clone and build
-git clone https://github.com/shrec/UltrafastSecp256k1.git
+git clone https://github.com/shrec/Secp256K1fast.git
 cd UltrafastSecp256k1
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j$(nproc)

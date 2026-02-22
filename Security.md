@@ -48,8 +48,8 @@ The following operations are designed to be constant-time:
 
 Report security vulnerabilities privately:
 
-1. **Preferred**: [GitHub Security Advisories](https://github.com/shrec/UltrafastSecp256k1/security/advisories/new)
-2. **Email**: See [SECURITY.md](https://github.com/shrec/UltrafastSecp256k1/blob/main/SECURITY.md)
+1. **Preferred**: [GitHub Security Advisories](https://github.com/shrec/Secp256K1fast/security/advisories/new)
+2. **Email**: See [SECURITY.md](https://github.com/shrec/Secp256K1fast/blob/main/SECURITY.md)
 
 **Do NOT** open public issues for security vulnerabilities.
 
@@ -63,6 +63,6 @@ Report security vulnerabilities privately:
 
 ## See Also
 
-- [SECURITY.md](https://github.com/shrec/UltrafastSecp256k1/blob/main/SECURITY.md)
-- [THREAT_MODEL.md](https://github.com/shrec/UltrafastSecp256k1/blob/main/THREAT_MODEL.md)
+- [SECURITY.md](https://github.com/shrec/Secp256K1fast/blob/main/SECURITY.md)
+- [THREAT_MODEL.md](https://github.com/shrec/Secp256K1fast/blob/main/THREAT_MODEL.md)
 - [[Architecture]] — Design philosophy

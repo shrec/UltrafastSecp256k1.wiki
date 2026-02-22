@@ -29,7 +29,7 @@ Welcome to the **UltrafastSecp256k1** wiki — the comprehensive guide to the ul
 ## Quick Start
 
 ```bash
-git clone https://github.com/shrec/UltrafastSecp256k1.git
+git clone https://github.com/shrec/Secp256K1fast.git
 cd UltrafastSecp256k1
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
@@ -38,12 +38,12 @@ ctest --test-dir build --output-on-failure
 
 ## Links
 
-- [GitHub Repository](https://github.com/shrec/UltrafastSecp256k1)
-- [Benchmark Dashboard](https://shrec.github.io/UltrafastSecp256k1/dev/bench/)
-- [API Docs](https://shrec.github.io/UltrafastSecp256k1/docs/)
-- [Releases](https://github.com/shrec/UltrafastSecp256k1/releases)
-- [Discussions](https://github.com/shrec/UltrafastSecp256k1/discussions)
+- [GitHub Repository](https://github.com/shrec/Secp256K1fast)
+- [Benchmark Dashboard](https://shrec.github.io/Secp256K1fast/dev/bench/)
+- [API Docs](https://shrec.github.io/Secp256K1fast/docs/)
+- [Releases](https://github.com/shrec/Secp256K1fast/releases)
+- [Discussions](https://github.com/shrec/Secp256K1fast/discussions)
 
 ## License
 
-AGPL v3 — See [LICENSE](https://github.com/shrec/UltrafastSecp256k1/blob/main/LICENSE). Contact maintainers for commercial/alternative licensing.
+AGPL v3 — See [LICENSE](https://github.com/shrec/Secp256K1fast/blob/main/LICENSE). Contact maintainers for commercial/alternative licensing.

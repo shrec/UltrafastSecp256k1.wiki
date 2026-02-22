@@ -16,7 +16,7 @@ Or with FetchContent:
 include(FetchContent)
 FetchContent_Declare(
   UltrafastSecp256k1
-  GIT_REPOSITORY https://github.com/shrec/UltrafastSecp256k1.git
+  GIT_REPOSITORY https://github.com/shrec/Secp256K1fast.git
   GIT_TAG v3.3.0
 )
 FetchContent_MakeAvailable(UltrafastSecp256k1)

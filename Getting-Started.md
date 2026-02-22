@@ -15,7 +15,7 @@
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/shrec/UltrafastSecp256k1.git
+git clone https://github.com/shrec/Secp256K1fast.git
 cd UltrafastSecp256k1
 
 # Configure (Release)
@@ -31,7 +31,7 @@ ctest --test-dir build --output-on-failure
 ### Windows (MSVC)
 
 ```powershell
-git clone https://github.com/shrec/UltrafastSecp256k1.git
+git clone https://github.com/shrec/Secp256K1fast.git
 cd UltrafastSecp256k1
 
 cmake -S . -B build

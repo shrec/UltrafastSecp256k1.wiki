@@ -73,10 +73,10 @@ AGPL ensures that improvements to the cryptographic core benefit the entire comm
 ## Contributing
 
 ### How can I contribute?
-See [CONTRIBUTING.md](https://github.com/shrec/UltrafastSecp256k1/blob/main/CONTRIBUTING.md). Look for issues labeled [`good first issue`](https://github.com/shrec/UltrafastSecp256k1/labels/good%20first%20issue).
+See [CONTRIBUTING.md](https://github.com/shrec/Secp256K1fast/blob/main/CONTRIBUTING.md). Look for issues labeled [`good first issue`](https://github.com/shrec/Secp256K1fast/labels/good%20first%20issue).
 
 ### Where do I ask questions?
-[GitHub Discussions](https://github.com/shrec/UltrafastSecp256k1/discussions) — use the Q&A category.
+[GitHub Discussions](https://github.com/shrec/Secp256K1fast/discussions) — use the Q&A category.
 
 ---
 
